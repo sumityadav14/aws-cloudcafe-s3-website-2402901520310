@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #faf6f1;
+  color: #2c1e16;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  background: linear-gradient(135deg, #3b2314, #6f4227);
+  color: #fff8f0;
+  padding: 1.5rem 2rem 4rem;
+}
+
+.nav {
+  max-width: 960px;
+  margin: 0 auto 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.badge {
+  background: rgba(255, 255, 255, 0.16);
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.hero-content {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.hero-content p {
+  max-width: 560px;
+  opacity: 0.92;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  background: #e89f43;
+  color: #2c1e16;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: #f0b15e;
+}
+
+.container {
+  max-width: 960px;
+  width: 100%;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+  flex: 1;
+}
+
+.container h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1.25rem;
+  color: #3b2314;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #eadfd3;
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 12px rgba(44, 30, 22, 0.05);
+}
+
+.card h3 {
+  margin-bottom: 0.5rem;
+  color: #4a2c18;
+}
+
+.card p {
+  font-size: 0.92rem;
+  color: #5c493d;
+  margin-bottom: 0.9rem;
+}
+
+.price {
+  font-weight: 700;
+  color: #a65c1b;
+}
+
+.error-box {
+  max-width: 560px;
+  margin: 5rem auto;
+  text-align: center;
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 14px;
+  border: 1px solid #eadfd3;
+}
+
+.error-box h1 {
+  font-size: 3.5rem;
+  color: #6f4227;
+}
+
+.error-box h2 {
+  margin-bottom: 0.75rem;
+}
+
+.error-box p {
+  color: #5c493d;
+  margin-bottom: 1.5rem;
+}
+
+.footer {
+  background: #2c1e16;
+  color: #eadfd3;
+  text-align: center;
+  padding: 1.25rem;
+  font-size: 0.9rem;
+}
